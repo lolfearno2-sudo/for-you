@@ -1,0 +1,8 @@
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <path fill="#583042" d="M3 3h2v1h2v1h2v1h6V5h2V4h2V3h2v10h1v5h-1v1h-2v1h-3v1H8v-1H5v-1H3v-1H2v-5h1Z"/>
+  <path fill="#f5bc80" d="M4 4h1v1h2v1h2v1h6V6h2V5h2V4h1v9h1v5h-2v1h-3v1H8v-1H5v-1H3v-5h1Z"/>
+  <path fill="#ffe4aa" d="M4 4h1v1h2v1h2v1h6V6h2V5h2V4h1v9h1v4h-2v1H5v-1H3v-4h1Z"/>
+  <path fill="#fff6e0" d="M8 7h3v2h2V7h2v3h2v2h2v2h2v3h-2v1H5v-1H3v-3h2v-2h2v-2h1Z"/>
+  <path fill="#ff8c91" d="M5 6h1v1h1v1h1v1H6v1H5ZM19 6h-1v1h-1v1h-1v1h2v1h1ZM4 15h3v1H4ZM17 15h3v1h-3Z"/>
+  <path fill="#562b40" d="M7 12h2v3H7ZM15 12h2v3h-2ZM11 14h2v2h-2ZM9 16h2v1H9ZM13 16h2v1h-2ZM0 14h3v1H0ZM21 14h3v1h-3ZM0 17h3v1H0ZM21 17h3v1h-3Z"/>
+</svg>

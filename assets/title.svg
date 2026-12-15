@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 64 15" shape-rendering="crispEdges"><title>Для тебя</title>
+<defs><linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffef2"/><stop offset=".58" stop-color="#fff4dc"/><stop offset=".58" stop-color="#ffe3d4"/><stop offset="1" stop-color="#ffd2cf"/></linearGradient><path id="face" d="M2 0h7v1H2zM51 0h3v1H51zM2 1h7v1H2zM49 1h5v1H49zM2 2h2v1H2zM7 2h2v1H7zM48 2h2v1H48zM2 3h2v1H2zM7 3h2v1H7zM13 3h5v1H13zM20 3h6v1H20zM30 3h8v1H30zM40 3h5v1H40zM47 3h2v1H47zM56 3h6v1H56zM2 4h2v1H2zM7 4h2v1H7zM13 4h5v1H13zM19 4h7v1H19zM30 4h8v1H30zM39 4h7v1H39zM47 4h6v1H47zM55 4h7v1H55zM2 5h2v1H2zM7 5h2v1H7zM13 5h2v1H13zM16 5h2v1H16zM19 5h2v1H19zM24 5h2v1H24zM33 5h2v1H33zM39 5h2v1H39zM44 5h2v1H44zM47 5h7v1H47zM55 5h2v1H55zM60 5h2v1H60zM1 6h3v1H1zM7 6h2v1H7zM13 6h2v1H13zM16 6h2v1H16zM19 6h7v1H19zM33 6h2v1H33zM39 6h7v1H39zM47 6h2v1H47zM52 6h2v1H52zM55 6h7v1H55zM1 7h2v1H1zM7 7h2v1H7zM12 7h3v1H12zM16 7h2v1H16zM20 7h6v1H20zM33 7h2v1H33zM39 7h2v1H39zM47 7h2v1H47zM52 7h2v1H52zM56 7h6v1H56zM0 8h10v1H0zM11 8h3v1H11zM16 8h2v1H16zM20 8h2v1H20zM24 8h2v1H24zM33 8h2v1H33zM39 8h7v1H39zM47 8h7v1H47zM56 8h2v1H56zM60 8h2v1H60zM0 9h10v1H0zM11 9h2v1H11zM16 9h2v1H16zM19 9h2v1H19zM24 9h2v1H24zM33 9h2v1H33zM40 9h5v1H40zM48 9h5v1H48zM55 9h2v1H55zM60 9h2v1H60zM0 10h2v1H0zM8 10h2v1H8zM0 11h2v1H0zM8 11h2v1H8z"/></defs>
+<g fill="#432352">
+<use href="#face" x="0" y="-0.68"/>
+<use href="#face" x="-0.72" y="0"/>
+<use href="#face" x="0.72" y="0"/>
+<use href="#face" x="-0.72" y="1.25"/>
+<use href="#face" x="0.72" y="1.25"/>
+<use href="#face" x="0" y="1.95"/>
+</g><use href="#face" y="1.2" fill="#de5389"/><use href="#face" y=".68" fill="#ff8ba2"/><use href="#face" fill="url(#cream)"/></svg>
